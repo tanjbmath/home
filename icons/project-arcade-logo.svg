@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Project Arcade</title>
+  <desc id="desc">A honey-gold tabletop arcade cabinet with a violet screen and a mint play button.</desc>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#34284C"/><stop offset="1" stop-color="#181728"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#FFE393"/><stop offset=".58" stop-color="#FFC85B"/><stop offset="1" stop-color="#ED9B3C"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#4D3876"/><stop offset="1" stop-color="#292243"/>
+    </linearGradient>
+    <linearGradient id="deck" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#FFDF87"/><stop offset="1" stop-color="#FFBE4E"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#night)" d="M0 0h512v512H0z"/>
+  <circle cx="256" cy="256" r="173" fill="#7360A0" fill-opacity=".14"/>
+  <circle cx="256" cy="256" r="172" fill="none" stroke="#8C75BD" stroke-opacity=".23" stroke-width="2"/>
+  <!-- The cabinet stays within the circular Android icon mask's safe area. -->
+  <path d="M144 159Q144 135 168 134L342 134Q366 134 366 158L366 278 392 319Q398 329 398 338V376Q398 399 374 399H137Q113 399 113 376V338Q113 328 119 318L144 278Z" fill="#100D1D" opacity=".76"/>
+  <path d="M146 143Q146 120 169 120H343Q366 120 366 143V272L391 315Q396 324 396 335V363Q396 386 373 386H139Q116 386 116 363V335Q116 324 121 315L146 272Z" fill="#B8662F" stroke="#1E152D" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M147 142Q147 121 170 121H342Q365 121 365 142V273H147Z" fill="url(#gold)"/>
+  <path d="M156 145Q156 131 171 131H340Q353 131 356 144" fill="none" stroke="#FFF1B9" stroke-opacity=".84" stroke-width="4" stroke-linecap="round"/>
+  <rect x="165" y="147" width="182" height="121" rx="19" fill="#251B35"/>
+  <rect x="174" y="155" width="164" height="102" rx="13" fill="url(#glass)" stroke="#705697" stroke-width="2"/>
+  <path d="M175 182v-13q0-13 13-13h117l-61 47Z" fill="#C7A3FA" fill-opacity=".09"/>
+  <path d="M240 180q-7-4-7 4v46q0 8 7 4l43-23q7-4 0-8Z" fill="#0E1A24" opacity=".5" transform="translate(0 4)"/>
+  <path d="M240 180q-7-4-7 4v46q0 8 7 4l43-23q7-4 0-8Z" fill="#A6F3D6"/>
+  <path d="M146 272H366L391 313Q396 324 394 335H118Q116 324 121 315Z" fill="url(#deck)"/>
+  <path d="M118 336Q119 345 133 345H378Q392 345 394 336" fill="none" stroke="#FFEBAC" stroke-width="4" opacity=".85"/>
+  <ellipse cx="187" cy="314" rx="26" ry="10" fill="#302040"/>
+  <path d="M188 311l-10-24" stroke="#392846" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="176" cy="283" r="14" fill="#C65D5E" stroke="#38263D" stroke-width="4"/>
+  <path d="M170 280q2-5 7-4" stroke="#FFD2B3" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <ellipse cx="294" cy="310" rx="16" ry="10" fill="#4B355D"/>
+  <ellipse cx="294" cy="307" rx="12" ry="7" fill="#BAA0F8"/>
+  <ellipse cx="334" cy="304" rx="16" ry="10" fill="#573146"/>
+  <ellipse cx="334" cy="301" rx="12" ry="7" fill="#FF9B85"/>
+  <path d="M241 362h30" stroke="#703547" stroke-width="6" stroke-linecap="round"/>
+  <path d="M241 361h30" stroke="#FFB962" stroke-width="2" stroke-linecap="round"/>
+</svg>

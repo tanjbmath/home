@@ -1,11 +1,11 @@
 const scope = new URL(self.registration.scope);
 const shell = scope.href;
 const prefix = 'project-arcade-home-shell-';
-const cacheName = prefix + 'v1';
+const cacheName = prefix + 'v2';
 const assets = [
   './install.js', './manifest.webmanifest',
-  './icons/arcade-192.png', './icons/arcade-512.png',
-  './icons/arcade-maskable-512.png', './icons/apple-touch-icon.png',
+  './icons/project-arcade-logo.svg', './icons/project-arcade-192.png', './icons/project-arcade-512.png',
+  './icons/project-arcade-maskable-512.png', './icons/project-arcade-apple-180.png',
   './art/lumvee-epochs.webp', './art/lumvee-trials.webp',
 ].map(path => new URL(path, scope).href);
 

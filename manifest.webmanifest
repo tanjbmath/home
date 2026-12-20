@@ -10,8 +10,8 @@
   "background_color": "#181728",
   "lang": "en",
   "icons": [
-    {"src": "./icons/arcade-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
-    {"src": "./icons/arcade-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
-    {"src": "./icons/arcade-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+    {"src": "./icons/project-arcade-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./icons/project-arcade-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "./icons/project-arcade-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
   ]
 }
