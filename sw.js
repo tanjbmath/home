@@ -1,12 +1,12 @@
 const scope = new URL(self.registration.scope);
 const shell = scope.href;
 const prefix = 'project-arcade-home-shell-';
-const cacheName = prefix + 'v4';
+const cacheName = prefix + 'v5';
 const assets = [
   './install.js', './manifest.webmanifest',
   './icons/project-arcade-logo.svg', './icons/project-arcade-192.png', './icons/project-arcade-512.png',
   './icons/project-arcade-maskable-512.png', './icons/project-arcade-apple-180.png',
-  './art/lumvee-epochs.webp', './art/lumvee-trials.webp',
+  './art/gameon-town-play.webp', './art/steplocal-workspace.webp',
   './art/tide-chime-play.webp', './art/ministep-foxwood.webp',
   './art/step-workspace.webp', './art/numvote-response-field.webp', './art/hero-slice-city-play.webp',
 ].map(path => new URL(path, scope).href);
