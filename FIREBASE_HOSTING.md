@@ -8,6 +8,10 @@ Run from repo root in an authenticated terminal (Google Cloud Shell is suitable)
 
 ```sh
 npx --yes firebase-tools deploy --only hosting --project tanjbhome
-````
+```
 
-The predeploy hook rebuilds the allowlisted static files with Node. Do not deploy any other Firebase resources. Check Spark plan remains active, then confirm all eleven cards, PWA manifest/icon, service worker, rotating spotlight and OG image at the live URL. A prepared repository is not a confirmed deployment. If GitHub continuous deployment is desired, use Firebase's official `firebase init hosting:github` while signed in and restrict it to Hosting; never commit service-account keys. Avoid unnecessary paid billing services.
+The predeploy hook rebuilds the allowlisted static files with Node. Do not deploy any other Firebase resources. Check Spark plan remains active, then confirm all eleven cards, PWA manifest/icon, service worker, rotating spotlight and OG image at the live URL. A prepared repository is not a confirmed deployment. GitHub continuous deployment uses the repository's `firebase-hosting.yml` workflow and Google Workload Identity Federation, authorized for this repository's main branch only; it does not require a service-account key. Never commit temporary `gha-creds-*.json` or service-account keys. Avoid unnecessary paid billing services.
+
+## Continuous deployment
+
+The owner configured Google IAM `arcade-hosting-ci` with Hosting Admin, API Keys Viewer, and Service Usage Consumer on `tanjbhome`, and a GitHub OIDC provider restricted to repository ID 1501951359, owner ID 311760465, and `refs/heads/main`. Each relevant main-branch push tests, builds, obtains short-lived credentials, deploys only Hosting, and verifies exact live file hashes. `workflow_dispatch` is available on main. No PR deployment, long-lived credentials, or Firebase App Hosting/Blaze upgrade is required. Verify the workflow run before claiming a deployment succeeded.

@@ -1,0 +1,55 @@
+name: Deploy Project Arcade to Firebase Hosting
+on:
+  push:
+    branches: [main]
+    paths:
+      - index.html
+      - arcade.css
+      - spotlight.js
+      - install.js
+      - sw.js
+      - manifest.webmanifest
+      - art/**
+      - icons/**
+      - preview/**
+      - scripts/**
+      - test/**
+      - firebase.json
+      - .firebaserc
+      - .github/workflows/firebase-hosting.yml
+  workflow_dispatch:
+concurrency:
+  group: arcade-firebase-production
+  cancel-in-progress: false
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  deploy:
+    if: github.repository == 'tanjbmath/home' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Checkout approved main
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Set up Node
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '24'
+      - name: Test and build
+        run: |
+          node --test test/*.test.mjs
+          node scripts/build-firebase.mjs
+          npm install --global firebase-tools@16.0.1
+      - name: Authenticate to Google Cloud (keyless)
+        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77 # v3
+        with:
+          workload_identity_provider: projects/758644121115/locations/global/workloadIdentityPools/arcade-ci/providers/github
+          service_account: arcade-hosting-ci@tanjbhome.iam.gserviceaccount.com
+          project_id: tanjbhome
+      - name: Deploy static Hosting only
+        run: firebase deploy --only hosting --project tanjbhome --non-interactive
+      - name: Verify live bytes
+        run: node scripts/verify-firebase.mjs
