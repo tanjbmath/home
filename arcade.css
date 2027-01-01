@@ -19,7 +19,7 @@
 .spotlight-nav{position:absolute;z-index:3;bottom:12px;left:12px;display:flex;gap:2px;align-items:center;padding:3px;background:#0f1821e8;border:1px solid #ffffff60;box-shadow:0 4px 12px #0005;border-radius:9px;color:#fff}
 .spotlight-nav[hidden]{display:none!important}.spotlight-nav button{display:grid;place-items:center;flex:none;width:44px;height:44px;padding:0;background:transparent;border:0;border-radius:5px;font-size:20px;line-height:1;color:#fff;cursor:pointer}.spotlight-nav button:hover{background:#ffffff24}.spotlight-nav button:focus-visible{outline-offset:-2px}.spotlight-counter{font:700 12px/1 system-ui,sans-serif;white-space:nowrap;padding:0 4px;font-variant-numeric:tabular-nums}
 .spotlight:not([data-project-key=build]){background:#233143;border-color:#99b7d34c}.spotlight:not([data-project-key=build]) .genre{color:#c7d5ea}.spotlight:not([data-project-key=build]) h2{font-size:clamp(2rem,3.7vw,3.7rem);line-height:1.04;letter-spacing:-.047em}.spotlight[data-project-key=slice]{background:#312d3d}.spotlight[data-project-key=fireworks],.spotlight[data-project-key=space],.spotlight[data-project-key=tide]{background:#202d42}.spotlight[data-project-key=towns],.spotlight[data-project-key=mini],.spotlight[data-project-key=utarsim]{background:#293b31}.spotlight .spotlight-copy{min-height:428px}.spotlight .feature-tags{min-height:29px}.card.build-card{--accent:#b4e9b7}
-@media(min-width:781px){.game-grid .card.fireworks{grid-column:1/-1;display:grid;grid-template-columns:1.3fr 1fr;align-items:stretch}.game-grid .card.fireworks .art{min-height:260px;aspect-ratio:auto}.game-grid .card.fireworks .art img{position:absolute;inset:0}.game-grid .card.fireworks .card-copy{justify-content:center}.game-grid .card.fireworks .actions{margin-top:0}}
+
 @media(max-width:780px){.spotlight .spotlight-copy{min-height:365px}.spotlight:not([data-project-key=build]) h2{font-size:2.7rem}}
 @media(max-width:540px){.spotlight .spotlight-copy{min-height:376px}.spotlight:not([data-project-key=build]) h2{font-size:2.1rem}.spotlight-nav{left:7px;bottom:7px;padding:1px;gap:0}.spotlight-nav button{width:44px;height:44px}.spotlight-counter{font-size:11px;padding:0 3px}.spotlight .capture-tag{right:7px;bottom:7px;padding:4px 5px}.spotlight .spotlight-badge{font-size:10px}}
 @media(max-width:359px){.spotlight-nav .spotlight-counter{font-size:10px;padding:0 1px}.spotlight .capture-tag{font-size:9px}}
@@ -34,3 +34,7 @@
 @media(max-width:540px){.spotlight .spotlight-copy{min-height:398px}}
 @media(max-width:359px){.spotlight .spotlight-copy{min-height:430px}}
 @media(min-width:541px) and (max-width:780px){.spotlight .spotlight-copy{min-height:375px}}
+
+/* Two learning games, equal-size cards; introductory note spans their row. */
+.learning-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.learning-grid .card{display:flex;flex-direction:column}.learning-grid .art{aspect-ratio:1200/630;min-height:0}.learning-grid .art img{position:static}.learning-grid .learning-note{grid-column:1/-1}.learning-grid .card.space{background:var(--panel)}
+@media(max-width:540px){.learning-grid{grid-template-columns:1fr}}

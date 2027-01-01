@@ -56,3 +56,7 @@ Owner approved the complete eleven-project refresh and rotating spotlight at 19:
 
 ## PWA identity correction — 1 Jan 2027
 Owner reported that installing/updating Lumvee: Epochs replaced Project Arcade. Both manifests used `id: "./"`. The manifest ID is resolved against the origin of the resolved start URL (not the path of the manifest); all projects on `tanjbmath.github.io` therefore collided at `/`. Fixed Arcade to explicit `/home/`, retaining original launch URL/scope/icons and all UI/runtime behavior; bump shell cache v8 to refresh manifest. See [MDN manifest ID](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Manifest/Reference/id) and [Chrome identity](https://developer.chrome.com/docs/capabilities/pwa-manifest-id). Test origin-relative identity, not manifest-relative path. Existing conflicting installed shortcuts may require reinstalling without clearing site data. No game saves or storage cleared.
+
+
+### 1 Jan 2027 — learning category correction
+Galactic Math Defender moved to Learning alongside MiniSTEP. Six game cards, two learning cards, three classroom tools; all eleven entries retained. Browser checks at 360, 780 and 1440 px confirmed zero horizontal overflow and no JS errors. Arcade identity `/home/` unchanged, shell cache bumped to v9.

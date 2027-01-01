@@ -1,7 +1,7 @@
 const scope = new URL(self.registration.scope);
 const shell = scope.href;
 const prefix = 'project-arcade-home-shell-';
-const cacheName = prefix + 'v8';
+const cacheName = prefix + 'v9';
 const assets = [
   './install.js', './manifest.webmanifest', './arcade.css', './spotlight.js',
   './icons/project-arcade-logo.svg', './icons/project-arcade-192.png', './icons/project-arcade-512.png',
