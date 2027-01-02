@@ -10,7 +10,7 @@ Run from repo root in an authenticated terminal (Google Cloud Shell is suitable)
 npx --yes firebase-tools deploy --only hosting --project tanjbhome
 ```
 
-The predeploy hook rebuilds the allowlisted static files with Node. Do not deploy any other Firebase resources. Check Spark plan remains active, then confirm all eleven cards, PWA manifest/icon, service worker, rotating spotlight and OG image at the live URL. A prepared repository is not a confirmed deployment. GitHub continuous deployment uses the repository's `firebase-hosting.yml` workflow and Google Workload Identity Federation, authorized for this repository's main branch only; it does not require a service-account key. Never commit temporary `gha-creds-*.json` or service-account keys. Avoid unnecessary paid billing services.
+The predeploy hook rebuilds the allowlisted static files with Node. Do not deploy any other Firebase resources. Check Spark plan remains active, then confirm all ten cards, the two showcase-only actions, PWA manifest/icon, service worker, rotating spotlight and OG image at the live URL. A prepared repository is not a confirmed deployment. GitHub continuous deployment uses the repository's `firebase-hosting.yml` workflow and Google Workload Identity Federation, authorized for this repository's main branch only; it does not require a service-account key. Never commit temporary `gha-creds-*.json` or service-account keys. Avoid unnecessary paid billing services.
 
 ## Continuous deployment
 

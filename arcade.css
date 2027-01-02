@@ -38,3 +38,23 @@
 /* Two learning games, equal-size cards; introductory note spans their row. */
 .learning-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.learning-grid .card{display:flex;flex-direction:column}.learning-grid .art{aspect-ratio:1200/630;min-height:0}.learning-grid .art img{position:static}.learning-grid .learning-note{grid-column:1/-1}.learning-grid .card.space{background:var(--panel)}
 @media(max-width:540px){.learning-grid{grid-template-columns:1fr}}
+
+/* Two restricted classroom apps are description-and-screenshot showcases. */
+.actions [hidden]{display:none!important}
+.showcase-label{align-self:center;font-size:12px;font-weight:650;color:var(--muted)}
+.showcase-details{width:min(62rem,calc(100% - 1.5rem));max-height:calc(100dvh - 1.5rem);padding:0;border:1px solid #ffffff33;border-radius:14px;background:#1d2330;color:var(--ink);overflow:auto;box-shadow:0 24px 80px #0008}
+.showcase-details[open]{animation:dialog-in var(--arrive) var(--ease) both}
+.showcase-details::backdrop{background:#070a10d9}
+.showcase-details .toolbar{position:sticky;top:0;z-index:2;background:#1d2330}
+.showcase-details .showcase-content{padding:22px 25px 26px}
+.showcase-intro{margin:6px 0 16px;line-height:1.55;color:#e6ebf2}
+.showcase-image{margin:0 0 18px}
+.showcase-image img{display:block;width:100%;height:auto;border-radius:9px;border:1px solid var(--line)}
+.showcase-image figcaption{margin:7px 0 0;color:var(--muted);font-size:12px;line-height:1.4}
+.showcase-content h3{margin:8px 0 6px;font-size:18px}
+.showcase-features{padding-left:20px;margin:0 0 16px;color:#e0e5ed;line-height:1.55}
+.showcase-features li{padding-bottom:4px}
+.showcase-note{padding:12px 14px;background:#141925;border:1px solid #ffffff20;border-radius:8px;font-size:13px;color:var(--muted);margin:0}
+@media(max-width:540px){.showcase-details{width:calc(100% - 14px);max-height:calc(100dvh - 14px);border-radius:10px}.showcase-details .showcase-content{padding:16px 16px 19px}.showcase-intro{font-size:15px}.showcase-features{font-size:14px}.showcase-label{font-size:11px}}
+
+.showcase-gallery{display:grid;gap:18px;margin:0 0 20px}.showcase-gallery .showcase-image{margin:0}.showcase-gallery figcaption strong{color:var(--ink)}

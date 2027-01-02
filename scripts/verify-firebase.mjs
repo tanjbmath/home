@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 const base='https://tanjbhome.web.app/';
-const files=['index.html','manifest.webmanifest','sw.js','install.js','arcade.css','spotlight.js','art/project-arcade-og-2027.jpg','icons/project-arcade-192.png','icons/project-arcade-512.png','icons/project-arcade-maskable-512.png','preview/index.html'];
+const files=['index.html','manifest.webmanifest','sw.js','install.js','arcade.css','spotlight.js','art/project-arcade-og-10-2027.jpg','icons/project-arcade-192.png','icons/project-arcade-512.png','icons/project-arcade-maskable-512.png','preview/index.html','art/step-demo-teacher.webp','art/step-demo-review.webp','art/step-demo-student.webp','art/vote-demo-teacher.webp','art/vote-demo-student.webp','art/vote-demo-present.webp','art/arcade-step-demo-2027.webp','art/arcade-vote-demo-2027.webp'];
 const hash=b=>createHash('sha256').update(b).digest('hex');
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 for(let i=0;i<8;i++){
